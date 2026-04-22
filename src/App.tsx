@@ -19,9 +19,9 @@ type GameState = {
 
 // Dummy AI generated music tracks using reliable public domain / CC0 sources
 const TRACKS = [
-  { id: 1, title: 'NEURAL_OSCILLATIONS_V1.ogg', url: 'https://actions.google.com/sounds/v1/music/club_music_mix.ogg', duration: 'SYNTH_CORE' },
-  { id: 2, title: 'SYSTEM_BREACH_PROTOCOL.ogg', url: 'https://actions.google.com/sounds/v1/music/dance_music_mix.ogg', duration: 'CYBER_WAVE' },
-  { id: 3, title: 'GHOST_IN_THE_MACHINE.ogg', url: 'https://actions.google.com/sounds/v1/music/cinematic_ambience.ogg', duration: 'AMBIENT_VOID' },
+  { id: 1, title: 'NEURAL_OSCILLATIONS_V1.mp3', url: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3', duration: 'SYNTH_CORE' },
+  { id: 2, title: 'SYSTEM_BREACH_PROTOCOL.mp3', url: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3', duration: 'CYBER_WAVE' },
+  { id: 3, title: 'GHOST_IN_THE_MACHINE.mp3', url: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3', duration: 'AMBIENT_VOID' },
 ];
 
 export default function App() {
